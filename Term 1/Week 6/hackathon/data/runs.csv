@@ -89,3 +89,4 @@ started_at,where,fetched,new_items,errors
 2026-12-05T09:02:41Z,github-actions,2560,19,
 2026-12-05T17:58:29Z,github-actions,2575,29,
 2026-12-06T00:02:50Z,github-actions,2583,4,
+2026-12-06T07:30:06Z,github-actions,2504,4,gnews:netbeheerder: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=netbeheerder+when%3A7d&hl=nl&gl=NL&ceid=NL%3Anl
