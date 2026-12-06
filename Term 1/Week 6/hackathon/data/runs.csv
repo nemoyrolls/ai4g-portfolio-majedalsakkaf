@@ -90,3 +90,4 @@ started_at,where,fetched,new_items,errors
 2026-12-05T17:58:29Z,github-actions,2575,29,
 2026-12-06T00:02:50Z,github-actions,2583,4,
 2026-12-06T07:30:06Z,github-actions,2504,4,gnews:netbeheerder: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=netbeheerder+when%3A7d&hl=nl&gl=NL&ceid=NL%3Anl
+2026-12-06T17:07:45Z,github-actions,2528,23,gnews:hybride warmtepomp: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=hybride+warmtepomp+when%3A7d&hl=nl&gl=NL&ceid=NL%3Anl | gnews:isolatiesubsidie: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=isolatiesubsidie+when%3A7d&hl=nl&gl=NL&ceid=NL%3Anl
