@@ -97,3 +97,4 @@ started_at,where,fetched,new_items,errors
 2026-12-08T07:42:24Z,github-actions,2584,18,
 2026-12-08T20:25:27Z,github-actions,2489,101,gnews:elektrische auto laden: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=elektrische+auto+laden+when%3A7d&hl=nl&gl=NL&ceid=NL%3Anl | gnews:netbeheerder: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=netbeheerder+when%3A7d&hl=nl&gl=NL&ceid=NL%3Anl
 2026-12-09T05:44:01Z,github-actions,2607,21,
+2026-12-09T20:55:32Z,github-actions,2634,78,
