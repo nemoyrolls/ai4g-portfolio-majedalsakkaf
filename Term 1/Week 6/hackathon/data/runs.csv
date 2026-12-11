@@ -99,3 +99,4 @@ started_at,where,fetched,new_items,errors
 2026-12-09T05:44:01Z,github-actions,2607,21,
 2026-12-09T20:55:32Z,github-actions,2634,78,
 2026-12-10T09:35:09Z,github-actions,2608,38,
+2026-12-11T03:25:59Z,github-actions,2517,64,gnews:thuisbatterij: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=thuisbatterij+when%3A7d&hl=nl&gl=NL&ceid=NL%3Anl
