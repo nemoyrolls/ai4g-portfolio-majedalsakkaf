@@ -116,3 +116,4 @@ started_at,where,fetched,new_items,errors
 2026-12-18T00:34:47Z,github-actions,2481,10,gnews:thuisbatterij: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=thuisbatterij+when%3A7d&hl=nl&gl=NL&ceid=NL%3Anl | gnews:huis isoleren: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=huis+isoleren+when%3A7d&hl=nl&gl=NL&ceid=NL%3Anl
 2026-12-18T06:34:56Z,github-actions,2569,9,gnews:terugleverkosten: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=terugleverkosten+when%3A7d&hl=nl&gl=NL&ceid=NL%3Anl
 2026-12-18T13:51:45Z,github-actions,2563,32,gnews:laadpaal: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=laadpaal+when%3A7d&hl=nl&gl=NL&ceid=NL%3Anl
+2026-12-18T18:54:18Z,github-actions,2626,22,
