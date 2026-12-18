@@ -113,3 +113,4 @@ started_at,where,fetched,new_items,errors
 2026-12-17T09:47:29Z,github-actions,2565,39,
 2026-12-17T16:33:23Z,github-actions,2566,55,
 2026-12-17T21:13:22Z,github-actions,2586,23,
+2026-12-18T00:34:47Z,github-actions,2481,10,gnews:thuisbatterij: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=thuisbatterij+when%3A7d&hl=nl&gl=NL&ceid=NL%3Anl | gnews:huis isoleren: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=huis+isoleren+when%3A7d&hl=nl&gl=NL&ceid=NL%3Anl
