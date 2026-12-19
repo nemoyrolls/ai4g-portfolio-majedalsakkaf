@@ -118,3 +118,4 @@ started_at,where,fetched,new_items,errors
 2026-12-18T13:51:45Z,github-actions,2563,32,gnews:laadpaal: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=laadpaal+when%3A7d&hl=nl&gl=NL&ceid=NL%3Anl
 2026-12-18T18:54:18Z,github-actions,2626,22,
 2026-12-18T22:48:04Z,github-actions,2625,5,
+2026-12-19T02:09:11Z,github-actions,2605,2,
