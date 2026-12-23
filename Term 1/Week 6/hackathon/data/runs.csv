@@ -137,3 +137,4 @@ started_at,where,fetched,new_items,errors
 2026-12-22T21:33:00Z,github-actions,2592,19,
 2026-12-23T02:18:23Z,github-actions,2581,6,
 2026-12-23T09:57:26Z,github-actions,2572,25,
+2026-12-23T17:16:35Z,github-actions,2532,17,gnews:laadpalen: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=laadpalen+when%3A7d&hl=nl&gl=NL&ceid=NL%3Anl
