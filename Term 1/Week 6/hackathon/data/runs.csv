@@ -140,3 +140,4 @@ started_at,where,fetched,new_items,errors
 2026-12-23T17:16:35Z,github-actions,2532,17,gnews:laadpalen: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=laadpalen+when%3A7d&hl=nl&gl=NL&ceid=NL%3Anl
 2026-12-23T21:57:51Z,github-actions,2558,11,
 2026-12-24T02:38:08Z,github-actions,2552,3,
+2026-12-24T10:19:55Z,github-actions,2475,27,gnews:thuisbatterij: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=thuisbatterij+when%3A7d&hl=nl&gl=NL&ceid=NL%3Anl
