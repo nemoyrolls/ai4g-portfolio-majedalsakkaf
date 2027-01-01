@@ -169,3 +169,4 @@ started_at,where,fetched,new_items,errors
 2026-12-31T10:52:16Z,github-actions,2301,22,gnews:salderingsregeling: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=salderingsregeling+when%3A7d&hl=nl&gl=NL&ceid=NL%3Anl
 2026-12-31T18:44:32Z,github-actions,2353,37,
 2027-01-01T00:34:02Z,github-actions,2354,16,
+2027-01-01T08:17:01Z,github-actions,2352,11,
