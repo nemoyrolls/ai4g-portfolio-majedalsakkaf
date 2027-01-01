@@ -171,3 +171,4 @@ started_at,where,fetched,new_items,errors
 2027-01-01T00:34:02Z,github-actions,2354,16,
 2027-01-01T08:17:01Z,github-actions,2352,11,
 2027-01-01T16:46:10Z,github-actions,2367,24,
+2027-01-01T22:45:45Z,github-actions,2315,4,gnews:spouwmuurisolatie: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=spouwmuurisolatie+when%3A7d&hl=nl&gl=NL&ceid=NL%3Anl | gnews:vloerisolatie: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=vloerisolatie+when%3A7d&hl=nl&gl=NL&ceid=NL%3Anl | gnews:laadpaal: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=laadpaal+when%3A7d&hl=nl&gl=NL&ceid=NL%3Anl | gnews:laadpalen: 429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=laadpalen+when%3A7d&hl=nl&gl=NL&ceid=NL%3Anl
